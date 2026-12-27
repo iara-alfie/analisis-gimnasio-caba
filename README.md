@@ -31,7 +31,7 @@ San Nicolás queda primero en 8 de los 12 escenarios. En los otros 4, cuando el 
 pip install -r requirements.txt
 ```
 
-Agregá los archivos de datos en `datos/` (ver `datos/LEEME.md`) y abrí `analisis_gimnasio_caba.ipynb` en Jupyter o Google Colab.
+Abrí `analisis_gimnasio_caba.ipynb` en Jupyter y ejecutá todas las celdas. Los datos ya están en la carpeta `datos/` (ver `datos/LEEME.md`). En Google Colab, subí también esa carpeta.
 
 ## Herramientas
 
